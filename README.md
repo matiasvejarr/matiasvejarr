@@ -1,8 +1,12 @@
-# Hola, soy Matias
+# Matías Vejar Reyes
+**Ingeniero Civil en Bioinformática · Universidad de Talca**
 
-Estoy aprendiendo bioinformática construyendo proyectos y comprobando sus resultados.
+[Portafolio](https://matiasvejarr.github.io) · [LinkedIn](https://www.linkedin.com/in/matiasvejarreyes/) · matiasvejarr@gmail.com
 
-### Proyecto destacado
-**[Buscador de ORF](https://github.com/matiasvejarr/orf-plasmido)**: recupera 9 de 10 genes anotados de un plásmido de *Yersinia pestis*. [Ver informe](https://matiasvejarr.github.io/orf-plasmido/)
+### Proyectos
+- [ORF Explorer](https://matiasvejarr.github.io/orf-plasmido/): búsqueda de marcos abiertos de lectura, comparada con una anotación real.
+- [Control de calidad FASTQ](https://matiasvejarr.github.io/fastq/)
+- [Alineador de secuencias](https://matiasvejarr.github.io/alineador/)
+- [TaskNova](https://matiasvejarr.github.io/TaskNova/)
 
-**Portafolio:** https://matiasvejarr.github.io
+**Herramientas:** Python · JavaScript · Git · Linux
