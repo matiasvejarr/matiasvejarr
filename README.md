@@ -10,6 +10,5 @@
 - [ORF Explorer](https://matiasvejarr.github.io/orf-plasmido/): búsqueda de marcos abiertos de lectura, comparada con una anotación real.
 - [Control de calidad FASTQ](https://matiasvejarr.github.io/fastq/)
 - [Alineador de secuencias](https://matiasvejarr.github.io/alineador/)
-- [TaskNova](https://matiasvejarr.github.io/TaskNova/)
 
 **Herramientas:** Python · R · Bash · SQL · BEDTools · Samtools · Bowtie2 · MACS2 · GNU/Linux
